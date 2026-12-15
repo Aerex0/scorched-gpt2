@@ -1,5 +1,5 @@
 [project]
-name = "gpt2-from-scratch"
+name = "scorched-gpt2"
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
